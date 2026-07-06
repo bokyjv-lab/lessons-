@@ -1,0 +1,296 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+
+
+
+header {
+    width: 1200px;
+    height: 54px;
+    margin: 0 auto;
+    padding-top: 2px;
+    margin: 25px auto;
+    border-bottom: 0.3px solid #46A35880;
+
+
+}
+
+
+.countainer {
+    display: flex;
+    align-items: center;
+}
+
+.navbar {
+    margin-left: 228px;
+
+    a {
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 100%;
+        letter-spacing: 0%;
+
+        &:not(:first-of-type) {
+            margin-left: 50px;
+        }
+
+        font-size: 16px;
+        text-decoration: none;
+        font-weight: 400;
+        color: #3D3D3D;
+
+
+    }
+
+    .home {
+        font-weight: 700;
+        font-size: 16px;
+        border-bottom: 3px solid #46A358;
+        padding-bottom: 22px;
+    }
+
+}
+
+
+
+
+.button1 {
+    width: 100px;
+    height: 35px;
+    border-radius: 6px;
+    background-color: #46A358;
+    margin-left: 30px;
+    border: none;
+
+ 
+
+    span {
+        font-weight: 500;
+        font-size: 16px;
+        color: #FFFFFF;
+
+
+    }
+
+}
+
+
+
+.button1 {
+    color: #f5f5f5;
+    font-size: 16px;
+    line-height: 20px;
+    font-weight: 700;
+    background-color: #46A358;
+    border-radius: 6px;
+    height: 35px;
+    width: 100px;
+    margin-left: 30px;
+    cursor: pointer;
+
+}
+
+.content {
+    height: 450px;
+    width: 1200px;
+    margin: 0 auto;
+    margin-top: 12px;
+    display: flex;
+
+
+
+}
+
+.pot {
+
+    margin-left: auto;
+}
+
+
+.main-title {
+    margin-top: 68px;
+}
+
+
+
+.text1 {
+    margin-top: 7px;
+
+}
+
+h1 {
+
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 16px;
+    letter-spacing: 10%;
+    margin-bottom: 7px;
+    color: #3D3D3D;
+}
+
+h2 {
+    font-weight: 900;
+    font-size: 70px;
+    line-height: 70px;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+
+    .Make-text {
+        color: #3D3D3D;
+    }
+}
+
+p {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    margin-top: 5px;
+}
+
+.butoon2 {
+    margin-top: 44px;
+    color: #f5f5f5;
+    font-size: 16px;
+    line-height: 20px;
+    font-weight: 700;
+    background-color: #46A358;
+    border-radius: 6px;
+    height: 35px;
+    width: 140px;
+    cursor: pointer;
+    border: none;
+}
+
+aside {
+
+    width: 310px;
+    height: 774px;
+    margin-top: 26px;
+
+}
+
+
+ul {
+    display: flex;
+    flex-direction: column;
+    line-height: 40px;
+    margin-top: 7px;
+    margin-left: 30px;
+
+
+    a {
+        color: #3D3D3D;
+        text-decoration: none;
+        font-size: 15px;
+        font-weight: 700;
+    }
+
+    .a-HousePlants {
+        color: #46A358;
+    }
+
+
+}
+
+h3 {
+    font-size: 18px;
+    font-weight: 700;
+
+    padding-top: 14px;
+    margin-left: 18px;
+}
+
+
+.nav2 {
+
+    width: 838px;
+    height: 23px;
+    margin-top: 26px;
+    margin-bottom: 30px;
+
+    & a:not(:first-child) {
+        margin-left: 38px;
+      
+    }
+
+    a {
+        text-decoration: none;
+        color: #3D3D3D;
+        font-weight: 400;
+        font-size: 15px;
+        line-height: 16px;
+        letter-spacing: 0%;
+
+    }
+
+    .All-Plants {
+        color: #46A358;
+        font-weight: 700;
+        font-size: 15px;
+        line-height: 16px;
+        border-bottom: 3px solid;
+       letter-spacing: 0%;
+    }
+
+.Short {
+    color: #3D3D3D;
+        font-weight: 400;
+        font-size: 15px;
+        line-height: 16px;
+        letter-spacing: 0%;
+        margin-left: 370px;
+    
+
+}
+
+
+}
+
+
+
+.product {
+    margin-top: 30px;
+    width: 840px;
+    height: 1190px;
+}
+
+.product-card {
+    /* width: 258px; */
+    height: 350px;
+    padding-top: 1px;
+    display: flex;
+    gap: 30px;
+
+
+}
+
+.product-card2 {
+
+    height: 350px;
+    padding-top: 1px;
+    display: flex;
+    gap: 30px;
+    margin-top: 70px;
+}
+
+.product-img {
+
+    width: 250px;
+    height: 250px;
+    margin: 31px 4px 19px 4px;
+
+}
+
+.product-price {
+    margin-top: 24px;
+}
+
+.collor-grin {
+
+    color: #46A358;
+}
