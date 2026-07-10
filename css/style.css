@@ -36,6 +36,9 @@ header {
         font-size: 16px;
         line-height: 100%;
         letter-spacing: 0%;
+          border-bottom: 3px solid transparent;
+          transition: border-bottom 0.3s;
+        padding-bottom: 22px;
 
         &:not(:first-of-type) {
             margin-left: 50px;
@@ -52,14 +55,19 @@ header {
     .home {
         font-weight: 700;
         font-size: 16px;
-        border-bottom: 3px solid #46A358;
         padding-bottom: 22px;
+        
     }
 
+    
 }
 
 
-
+ .navbar a:hover {
+            border-bottom: 3px solid green;
+            color: #3D3D3D;
+         
+        }
 
 .button1 {
     width: 100px;
@@ -216,6 +224,7 @@ h3 {
     margin-top: 26px;
     margin-bottom: 30px;
 
+
     & a:not(:first-child) {
         margin-left: 38px;
 
@@ -228,6 +237,8 @@ h3 {
         font-size: 15px;
         line-height: 16px;
         letter-spacing: 0%;
+         border-bottom: 3px solid transparent;
+          transition: border-bottom 0.3s;
 
     }
 
@@ -236,7 +247,7 @@ h3 {
         font-weight: 700;
         font-size: 15px;
         line-height: 16px;
-        border-bottom: 3px solid;
+        /* border-bottom: 3px solid; */
         letter-spacing: 0%;
     }
 
@@ -254,16 +265,20 @@ h3 {
 
 }
 
-
+.nav2 a:hover {
+    border-bottom: 3px solid green;
+    color: #46A358;
+}
 
 .product {
     margin-top: 30px;
     width: 840px;
     height: 1190px;
+
 }
 
 .product-card {
-    /* width: 258px; */
+
     height: 350px;
     padding-top: 1px;
     display: flex;
@@ -273,32 +288,82 @@ h3 {
 }
 
 .product-card2 {
-
-
     height: 350px;
     padding-top: 1px;
     display: flex;
     gap: 30px;
     margin-top: 70px;
+
 }
 
 .product-img {
-
-
+    border-top: 2px solid transparent;
     width: 250px;
     height: 250px;
     margin: 31px 4px 19px 4px;
 
+    &:hover {
+
+        border-top: 2px solid transparent;
+        border-top: 2px solid #46A358;
+
+        .plants-button {
+            opacity: 1;
+
+        }
+    }
+}
+
+
+.plants-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    opacity: 0;
+  
+
+    button {
+        border: none;
+        background-color: #FBFBFB;
+        width: 35px;
+        height: 35px;
+        border-radius: 4px;
+        
+    }
+
+    svg {
+        height: 20px;
+        width: 20px;
+    }
+
+    button:hover svg path {
+        fill: #46A358;
+    }
+
 }
 
 .product-price {
-    margin-top: 24px;
+    margin-top: 12px;
+
+    span {
+        color: #3D3D3D;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 16px;
+        letter-spacing: 0%;
+    }
+    
+    p {
+        color: #46A358;
+        font-weight: 700;
+        font-size: 18px;
+        line-height: 16px;
+        letter-spacing: 0%;
+    }
 }
 
-.collor-grin {
-
-    color: #46A358;
-}
 
 .card-trends {
 
@@ -326,31 +391,31 @@ h3 {
 
 .text-left {
 
-    
+
     text-align: right;
     width: 586px;
     height: 250px;
     margin: 37px 0;
     z-index: 2;
 
-  h2 {
-font-weight: 900;
-font-size: 18px;
-line-height: 24px;
-letter-spacing: 0%;
-text-transform: uppercase;
+    h2 {
+        font-weight: 900;
+        font-size: 18px;
+        line-height: 24px;
+        letter-spacing: 0%;
+        text-transform: uppercase;
 
 
-  }
+    }
 
-  p {
+    p {
 
-    font-weight: 400;
-font-size: 14px;
-line-height: 24px;
-letter-spacing: 0%;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 24px;
+        letter-spacing: 0%;
 
-}
+    }
 
 }
 
@@ -377,13 +442,13 @@ letter-spacing: 0%;
     width: 140px;
     cursor: pointer;
     border: none;
-  
-   
-span {
-display: flex;
-justify-content: center;
-gap: 2px;
 
-}
+
+    span {
+        display: flex;
+        justify-content: center;
+        gap: 2px;
+
+    }
 
 }
