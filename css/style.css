@@ -7,67 +7,143 @@
 
 
 
-
 header {
-
     width: 1200px;
-    height: 54px;
+    height: 53px;
     margin: 0 auto;
-    padding-top: 2px;
-    margin: 25px auto;
-    border-bottom: 0.3px solid #46A35880;
-
+    border-bottom: 1px solid green;
+    margin-top: 25px;
 
 }
-
 
 .countainer {
 
     display: flex;
-    align-items: center;
+    justify-content: space-between;
 
 }
 
-.navbar {
-    margin-left: 228px;
+.navbar>ul {
+    display: flex;
+    padding-top: 8px;
+    gap: 50px;
+
+
+
+    li {
+        list-style: none;
+        position: relative;
+    }
+
+
 
     a {
+        text-decoration: none;
+        color: #3D3D3D;
+        padding-bottom: 22px;
         font-weight: 400;
         font-size: 16px;
         line-height: 100%;
         letter-spacing: 0%;
-          border-bottom: 3px solid transparent;
-          transition: border-bottom 0.3s;
-        padding-bottom: 22px;
-
-        &:not(:first-of-type) {
-            margin-left: 50px;
-        }
-
-        font-size: 16px;
-        text-decoration: none;
-        font-weight: 400;
-        color: #3D3D3D;
-
 
     }
 
     .home {
         font-weight: 700;
         font-size: 16px;
-        padding-bottom: 22px;
-        
+        line-height: 100%;
+        letter-spacing: 0%;
     }
 
-    
+    .sublist {
+        display: none;
+        position: absolute;
+        top: 38px;
+        width: 188px;
+        padding-top: 12px;
+        left: 50%;
+        transform: translateX(-50%);
+
+
+
+        li {
+
+            background: #EDF6EE;
+            width: 188px;
+            height: 35px;
+            padding: 10px;
+            border: none;
+
+            &:hover {
+                background: #46A358;
+                
+               >a {
+                    color: #EDF6EE;
+                    font-weight: 700;
+                }
+
+            }
+
+        }
+
+        .Priminga {
+
+            position: relative;
+
+            >a {
+                display: flex;
+                justify-content: space-between;
+                border: none;
+                font-size: 16px;
+                line-height: 100%;
+                letter-spacing: 0%;
+
+            }
+        }
+    }
 }
 
 
- .navbar a:hover {
-            border-bottom: 3px solid green;
-            color: #3D3D3D;
-         
-        }
+
+.Priminga:hover>a>span {
+    transform: rotate(180deg);
+}
+
+.Priminga .sublist-two li a{
+
+    border: none;
+}
+
+.sublist-two {
+    display: none;
+    position: absolute;
+    top: 0;
+    left: 100%;
+    width: 188px;
+    top: 0;
+    transform: translateY(-50%);
+    padding-left: 2px;
+}
+
+ 
+
+.Priminga:hover .sublist-two {
+    display: block;
+}
+
+
+li:hover .sublist {
+
+    display: block;
+}
+
+
+.navbar a:hover {
+    border-bottom: 3px solid green;
+    color: #46A358;
+    color: #3D3D3D;
+font-weight: 700;
+}
 
 .button1 {
     width: 100px;
@@ -111,8 +187,6 @@ header {
     margin: 0 auto;
     margin-top: 12px;
     display: flex;
-
-
 
 }
 
@@ -183,30 +257,32 @@ aside {
     height: 774px;
     margin-top: 26px;
 
+    ul {
+        display: flex;
+        flex-direction: column;
+        line-height: 40px;
+        margin-top: 7px;
+        margin-left: 30px;
+
+
+        a {
+            color: #3D3D3D;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 700;
+        }
+
+        .a-HousePlants {
+            color: #46A358;
+        }
+
+
+    }
+
 }
 
 
-ul {
-    display: flex;
-    flex-direction: column;
-    line-height: 40px;
-    margin-top: 7px;
-    margin-left: 30px;
 
-
-    a {
-        color: #3D3D3D;
-        text-decoration: none;
-        font-size: 15px;
-        font-weight: 700;
-    }
-
-    .a-HousePlants {
-        color: #46A358;
-    }
-
-
-}
 
 h3 {
     font-size: 18px;
@@ -237,8 +313,8 @@ h3 {
         font-size: 15px;
         line-height: 16px;
         letter-spacing: 0%;
-         border-bottom: 3px solid transparent;
-          transition: border-bottom 0.3s;
+        border-bottom: 3px solid transparent;
+        transition: border-bottom 0.3s;
 
     }
 
@@ -247,7 +323,6 @@ h3 {
         font-weight: 700;
         font-size: 15px;
         line-height: 16px;
-        /* border-bottom: 3px solid; */
         letter-spacing: 0%;
     }
 
@@ -322,7 +397,7 @@ h3 {
     gap: 10px;
     width: 100%;
     opacity: 0;
-  
+
 
     button {
         border: none;
@@ -330,7 +405,7 @@ h3 {
         width: 35px;
         height: 35px;
         border-radius: 4px;
-        
+
     }
 
     svg {
@@ -354,7 +429,7 @@ h3 {
         line-height: 16px;
         letter-spacing: 0%;
     }
-    
+
     p {
         color: #46A358;
         font-weight: 700;
