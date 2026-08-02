@@ -44,19 +44,20 @@
 }
 
 header {
- max-width: 1200px;
-    width: 100%px;
-    height: 53px;
+    max-width: 1200px;
+    width: 100%;
+    min-height: 54px;
     margin: 0 auto;
     border-bottom: 1px solid green;
-    margin-top: 24px;
 
 }
 
-.countainer {
+.container {
 
     display: flex;
     justify-content: space-between;
+    max-width: 1200px;
+    width: 100%;
 
 }
 
@@ -85,8 +86,6 @@ header {
         line-height: 100%;
         letter-spacing: 0%;
 
-
-        /* border-bottom: 3px solid transparent; */
         &:after {
             content: "";
             transition-timing-function: linear;
@@ -151,7 +150,7 @@ header {
 }
 
 .navbar a:hover::after {
-    /* border-bottom: 3px solid green; */
+
     color: #46A358;
     color: #3D3D3D;
     font-weight: 700;
@@ -232,29 +231,37 @@ li:hover .sublist {
 }
 
 /* main */
-/* main */
-/* main */
-/* main */
+
 
 main {
-    margin: auto;
+    /* margin: auto; */
     width: 1200px;
+    width: 100%;
     height: max-content;
     margin: 0 auto;
 
 }
 
 .content {
-    height: 470px;
-    width: 1200px;
+
+    max-width: 1200px;
+    width: 100%;
     margin: 0 auto;
     display: flex;
+    flex-wrap: wrap;
     padding-left: 40px;
     padding-top: 12px;
+
 }
 
 .pot {
+
+
     margin-left: auto;
+
+    img {
+        width: 100%;
+    }
 }
 
 
@@ -310,12 +317,35 @@ p {
 
 .main-mix {
     margin-top: 26px;
+    display: flex;
+    justify-content: center;
 }
+
+.product .product-card {
+    align-items: center;
+
+}
+
+.product .product-card2 {
+    align-items: center;
+
+}
+
+.card-trends .text-left {
+    text-align: center;
+}
+
+.card-trends .card-trends-one {
+    align-items: center;
+
+}
+
+
 
 aside {
 
     width: 310px;
-    height: 774px;
+
 
     ul {
         display: flex;
@@ -352,22 +382,16 @@ aside {
 
 
 .nav2 {
-
-    width: 838px;
-    height: 23px;
+    max-width: 838px;
+    width: 100%;
     margin-bottom: 30px;
 
-
-    
     & a:not(:first-child) {
         margin-left: 38px;
-        
-
     }
 
-
-
     a {
+
         text-decoration: none;
         color: #3D3D3D;
         font-weight: 400;
@@ -376,10 +400,12 @@ aside {
         letter-spacing: 0%;
         border-bottom: 3px solid transparent;
         transition: border-bottom 0.3s;
-
-  
     }
 
+    nav {
+        display: flex;
+        width: 100%;
+    }
 
     .Short {
         color: #3D3D3D;
@@ -388,11 +414,15 @@ aside {
         line-height: 16px;
         letter-spacing: 0%;
         margin-left: 370px;
-
-
     }
+}
 
-
+.All-Plants2 {
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    max-width: 838px;
+    width: 100%;
 }
 
 
@@ -439,15 +469,18 @@ aside {
 
 .product {
     margin-top: 30px;
-    width: 840px;
-    height: 1190px;
-    /* background-color: aliceblue; */
+    max-width: 840px;
+    width: 100%;
+
+
 
 }
 
 .product-card {
 
-    height: 350px;
+    /* height: 350px; */
+
+    width: 100%;
     padding-top: 1px;
     display: flex;
     gap: 30px;
@@ -456,7 +489,7 @@ aside {
 }
 
 .product-card2 {
-    height: 350px;
+    /* height: 350px; */
     padding-top: 1px;
     display: flex;
     gap: 30px;
@@ -466,8 +499,8 @@ aside {
 
 .product-img {
     border-top: 2px solid transparent;
-    width: 250px;
-    height: 250px;
+    max-width: 100%;
+    /* height: 250px; */
     margin: 31px 4px 19px 4px;
 
     &:hover {
@@ -535,9 +568,11 @@ aside {
 
 .card-trends {
 
-    width: 1200px;
-    height: 302px;
+    max-width: 1200px;
+    width: 100%;
+    /* height: 302px; */
     display: flex;
+    /* flex-wrap: wrap; */
     margin: 0 auto;
     margin-top: 94px;
     gap: 28px;
@@ -546,23 +581,18 @@ aside {
 }
 
 .card-trends-one {
-
-    width: 586px;
-    height: 250px;
+    max-width: 586px;
+    width: 100%;
+    /* height: 250px; */
     display: flex;
-    position: relative;
-
-
-
 
 }
 
 .text-left {
-
-
     text-align: right;
-    width: 586px;
-    height: 250px;
+    max-width: 586px;
+    width: 100%;
+    /* height: 250px; */
     margin: 37px 0;
     z-index: 2;
 
@@ -572,26 +602,21 @@ aside {
         line-height: 24px;
         letter-spacing: 0%;
         text-transform: uppercase;
-
-
     }
 
     p {
-
         font-weight: 400;
         font-size: 14px;
         line-height: 24px;
         letter-spacing: 0%;
-
     }
-
 }
 
 .img-14 {
 
     width: 287px;
     height: 292px;
-    position: absolute;
+
     bottom: 0;
     left: 0;
 
@@ -625,11 +650,10 @@ aside {
 
     width: 214px;
     height: 34px;
-    background-color: aliceblue;
-    margin-top: 90px;
+    padding-top: 90px;
     display: flex;
     justify-content: space-between;
-    margin-left: auto;
+    justify-self: end;
 
 
     button {
@@ -654,8 +678,8 @@ aside {
 
 .Blog-Section {
 
-    width: 1202px;
-    height: 448px;
+    max-width: 1200px;
+    width: 100%;
     margin: auto;
     margin-top: 144px;
 
@@ -686,11 +710,11 @@ aside {
 
 
 .cards-container {
-    width: 268px;
-    height: 166px;
+    width: 100%;
     display: flex;
     padding-top: 34px;
     gap: 44px;
+    /* flex-wrap: wrap; */
 
 
     .text-container {
@@ -761,37 +785,44 @@ aside {
 
 
 footer {
-    width: 1200px;
-    height: 610px;
+    max-width: 1200px;
+    width: 100%;
     margin: 0 auto;
     margin-top: 100px;
 
 
     .footer-top {
-        width: 1200px;
-        height: 250px;
+        max-width: 1200px;
+        /* width: 100%; */
+        /* flex-wrap: wrap; */
         display: flex;
         justify-content: center;
         padding-top: 40px;
 
         .footer-card {
 
-            width: 1152px;
-            height: 200px;
+            width: 100%;
             display: flex;
+            justify-content: space-between;
             gap: 62px;
 
 
             .footer-svg {
-                width: 204px;
-                height: 200 px;
+                width: 100%;
+
                 border-left: 1px solid #46A3581A;
             }
+
+
+
         }
     }
 }
 
+.Would-you {
 
+    margin-top: 4px;
+}
 
 
 .newslrtter-form {
@@ -852,9 +883,9 @@ footer {
 
 .information {
 
-    width: 1200px;
-    height: 88px;
-    /* background-color: #52C368; */
+    max-width: 1200px;
+    width: 100%;
+    /* height: 88px; */
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -863,7 +894,7 @@ footer {
     background: linear-gradient(to right, #EDF6EF, #52C368);
 
     .Buckingham {
-        width: 176px;
+        width: 100%;
         height: 44px;
     }
 
@@ -883,10 +914,10 @@ footer {
 
     a {
 
-  text-decoration: none;
-    color: #3D3D3D;
+        text-decoration: none;
+        color: #3D3D3D;
     }
-  
+
 
 }
 
@@ -895,13 +926,11 @@ footer {
     display: flex;
     justify-content: center;
 
-
-
 }
 
 .footer-inform-top {
 
-  
+
 
     h3 {
         font-size: 18px;
@@ -910,22 +939,22 @@ footer {
         letter-spacing: 0%;
         padding-bottom: 8px;
         white-space: nowrap;
-       
+
     }
 
-   li {
+    li {
         list-style: none;
         font-size: 14px;
         font-weight: 400;
         line-height: 30px;
         letter-spacing: 0%;
-       
 
-          a {
-         text-decoration: none;
-          color: #3D3D3D;
-    }
-       
+
+        a {
+            text-decoration: none;
+            color: #3D3D3D;
+        }
+
     }
 
 }
@@ -950,7 +979,7 @@ footer {
 
 .b4 {
     width: 224px;
-    margin-right: 154px;
+    margin-right: 0;
 
     h3 {
         padding: 0;
@@ -1083,18 +1112,336 @@ footer {
     border-radius: 5px;
     size: 13px;
 
+
 }
 
-@media (max-width: 768px) {
+
+@media screen and (max-width: 1200px) {
 
     header {
-     .navbar {
-display: none;
-     }
+        /* background-color: rgb(196, 77, 123); */
+        padding-left: 15px;
+        padding-right: 15px;
     }
 
-     .content  {
-display: flex;
+
+    .container {
+
+        align-items: center;
+    }
+
+
+    .content {
+        flex-wrap: nowrap;
+        align-items: center;
+        flex-direction: column;
+
+    }
+
+    .main-title,
+    .pot {
+        margin: 0 auto;
+        text-align: center;
+    }
+
+
+
+    .navbar>ul {
+        gap: 20px;
+    }
+
+    .div-aside {
+
+        display: none;
+    }
+
+    .buttons4 {
+        margin: 0 auto;
+    }
+
+
+    .cards-container {
+
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+
+    }
+
+    .card-trends-one {
+
+        margin: 0 auto;
+
+    }
+
+    .Blog-Section div {
+        margin: 0 auto;
+
+    }
+
+
+    footer .footer-top .footer-card {
+
+        justify-content: center;
+        text-align: center;
+
+
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        padding: 0 10px;
+
+    }
+
+    footer .footer-top .footer-card .footer-svg {
+        width: 100%;
+        text-align: center;
+    }
+
+    .Would-you {
+
+        grid-column: 1 / -1;
+        width: 100%;
+    }
+
+    .Would-you .newslrtter-form {
+
+        margin: 0 auto;
+    }
+
+    .Would-you .small-text {
+
+        margin: 0 auto;
+    }
+
+    .footer-inform {
+
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .footer-inform-top {
+
+        text-align: center;
+        margin: 0 auto;
+    }
+
+    .b4 {
+        width: 100%;
+        padding-top: 40px;
+    }
+
+
+ .footer-inform  .b4 {
+        width: 100%;
+        padding-top: 40px;
+        grid-column: 1 / -1;
+    }
+
+    .icon-mix {
+
+        margin: 0 auto;
+    }
+
+
+
+}
+
+
+
+
+
+
+/* ------------------------------------------------------------------------------------------------------------------------------------------------- */
+
+@media screen and (max-width: 992px) {
+    header {
+        /* background-color: rgb(196, 77, 123); */
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+
+    .container {
+
+        align-items: center;
+    }
+
+
+    .content {
+        justify-content: center;
+
+    }
+
+    .All-Plants2 {
+        display: none;
+    }
+
+
+
+    .main-title {
+
+        text-align: center;
+    }
+
+    .pot {
+        margin: 0 auto;
+    }
+
+    .navbar>ul {
+        gap: 20px;
+    }
+
+    .div-aside {
+
+        display: none;
+    }
+
+    .buttons4 {
+
+        margin: 0 auto;
+    }
+
+
+    .product {
+
+        width: 100%;
+
+    }
+
+    .product-card {
+        flex-direction: column;
+
+    }
+
+
+    .product-card2 {
+
         flex-direction: column;
     }
+
+    .ds-container {
+
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+
+    }
+
+
+
+    .Blog-Section div {
+        margin: 0 auto;
+
+    }
+
+    footer .footer-top .footer-card {
+
+        justify-content: center;
+        text-align: center;   
+
+    }
+
+
+
+    footer .footer-top .footer-card .footer-svg {
+        width: 100%;
+        text-align: center;
+    }
+
+
+    .footer-inform {
+
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+
+    }
+
+    .footer-inform-top {
+
+        text-align: center;
+        margin: 0 auto;
+    }
+
+   .footer-inform  .b4 {
+        width: 100%;
+        padding-top: 40px;
+        grid-column: 1 / -1;
+    }
+
+    .icon-mix {
+
+        margin: 0 auto;
+    }
+
+.card-trends-one {
+
+    flex-direction: column;
+}
+
+
+}
+
+
+
+/* ------------------------------------------------------------------------------------------------------------------------------------------------ */
+
+@media screen and (max-width: 768px) {
+
+    header {
+
+        /* background-color: bisque; */
+
+        .navbar {
+            display: none;
+        }
+    }
+
+    .Blog-Section {
+
+        margin-top: 250px;
+    }
+
+
+    .main-title {
+        flex-direction: column;
+    }
+
+
+
+    .cards-container {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .information {
+
+        flex-direction: column;
+    }
+
+    .footer-inform {
+        display: flex;
+        flex-direction: column;
+    }
+
+
+}
+
+
+@media screen and (max-width: 576px) {
+
+    .card-trends {
+
+        flex-direction: column;
+
+    }
+
+
+    .card-trends-one {
+
+        flex-direction: column;
+
+
+    }
+
+
 }
